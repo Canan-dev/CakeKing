@@ -1,0 +1,378 @@
+.menu-page {
+  background-color: var(--bg-cream);
+  min-height: 100vh;
+}
+
+/* Royal Menu Hero Banner */
+.menu-hero {
+  position: relative;
+  padding-top: 4rem;
+  padding-bottom: 2.75rem;
+  background:
+    radial-gradient(
+      circle at 50% 0%,
+      rgba(212, 175, 55, 0.16) 0%,
+      transparent 65%
+    ),
+    linear-gradient(180deg, var(--bg-cream-alt) 0%, var(--bg-cream) 100%);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.22);
+}
+
+.menu-hero-content {
+  text-align: center;
+  max-width: 700px;
+  margin-inline: auto;
+  margin-bottom: 2.5rem;
+}
+
+.menu-hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.15rem, 4.5vw, 3.35rem);
+  font-weight: 700;
+  line-height: 1.12;
+  color: var(--choco-deep);
+  margin: 0 0 1rem;
+}
+
+.menu-hero-subtitle {
+  font-size: clamp(0.98rem, 1.5vw, 1.12rem);
+  color: var(--choco-muted);
+  margin: 0;
+}
+
+/* Category Filter Tabs */
+.menu-tabs-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 0.5rem;
+  max-width: fit-content;
+  margin-inline: auto;
+  background-color: var(--surface-ivory);
+  border: 1px solid rgba(212, 175, 55, 0.28);
+  border-radius: var(--radius-pill);
+  box-shadow: var(--shadow-soft);
+}
+
+.menu-tab {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.62rem 1.15rem;
+  border: none;
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--choco-medium);
+  font-size: 0.92rem;
+  font-weight: 600;
+  transition: color 0.22s ease;
+  z-index: 1;
+}
+
+.menu-tab:hover {
+  color: var(--choco-deep);
+}
+
+.menu-tab--active {
+  color: var(--choco-deep);
+  font-weight: 700;
+}
+
+.menu-tab-pill {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(
+    135deg,
+    var(--gold-bright) 0%,
+    var(--gold-royal) 60%,
+    var(--gold-deep) 100%
+  );
+  box-shadow: 0 6px 18px rgba(212, 175, 55, 0.35);
+  z-index: -1;
+}
+
+.menu-tab-label {
+  position: relative;
+}
+
+.menu-tab-count {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.45rem;
+  height: 1.45rem;
+  padding-inline: 0.35rem;
+  border-radius: var(--radius-pill);
+  background: rgba(36, 19, 11, 0.08);
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: inherit;
+}
+
+.menu-tab--active .menu-tab-count {
+  background: rgba(36, 19, 11, 0.14);
+}
+
+/* Catalog Grid */
+.menu-catalog-section {
+  padding-top: 2.75rem;
+}
+
+.menu-results-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+
+.menu-results-count {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--choco-muted);
+}
+
+.menu-results-count strong {
+  color: var(--choco-deep);
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.75rem;
+}
+
+@media (min-width: 640px) {
+  .menu-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .menu-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+  }
+}
+
+/* Cake Card */
+.menu-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--surface-ivory);
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(212, 175, 55, 0.24);
+  box-shadow: var(--shadow-soft);
+  overflow: hidden;
+  transition: box-shadow 0.32s ease, border-color 0.32s ease;
+  will-change: transform;
+}
+
+.menu-card:hover {
+  box-shadow: var(--shadow-card-hover);
+  border-color: rgba(212, 175, 55, 0.6);
+}
+
+.menu-card-media {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  background-color: var(--bg-cream-alt);
+}
+
+.menu-card-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.menu-card:hover .menu-card-image {
+  transform: scale(1.07);
+}
+
+.menu-card-category {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  padding: 0.28rem 0.72rem;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 253, 249, 0.9);
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  color: var(--choco-deep);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  backdrop-filter: blur(8px);
+}
+
+.menu-card-badge {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  padding: 0.32rem 0.8rem;
+  border-radius: var(--radius-pill);
+  background: rgba(36, 19, 11, 0.86);
+  border: 1px solid rgba(233, 201, 102, 0.65);
+  color: var(--gold-bright);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  backdrop-filter: blur(8px);
+}
+
+.menu-card-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 1.4rem 1.45rem 1.55rem;
+}
+
+.menu-card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.55rem;
+}
+
+.menu-card-price {
+  font-weight: 700;
+  font-size: 1.02rem;
+  color: var(--gold-deep);
+  background: var(--gold-soft);
+  padding: 0.25rem 0.7rem;
+  border-radius: var(--radius-pill);
+}
+
+.menu-card-servings {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.32rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--choco-muted);
+}
+
+.menu-card-name {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--choco-deep);
+  margin: 0 0 0.25rem;
+  line-height: 1.25;
+}
+
+.menu-card-flavor {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--choco-medium);
+  margin: 0 0 0.7rem;
+}
+
+.menu-card-desc {
+  font-size: 0.9rem;
+  color: var(--choco-muted);
+  margin: 0 0 1.35rem;
+  flex: 1;
+}
+
+.menu-card-order-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 100%;
+  padding: 0.85rem 1.25rem;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(
+    135deg,
+    var(--choco-rich) 0%,
+    var(--choco-deep) 100%
+  );
+  color: var(--gold-bright);
+  font-weight: 700;
+  font-size: 0.94rem;
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  transition:
+    transform 0.22s ease,
+    box-shadow 0.22s ease,
+    background 0.22s ease,
+    color 0.22s ease;
+}
+
+.menu-card-order-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px -8px rgba(36, 19, 11, 0.45);
+  background: linear-gradient(
+    135deg,
+    var(--gold-royal) 0%,
+    var(--gold-deep) 100%
+  );
+  color: var(--choco-deep);
+}
+
+/* Custom Cake Inquiry Banner */
+.menu-custom-banner {
+  margin-top: 4rem;
+  padding: 2.25rem 2rem;
+  border-radius: var(--radius-lg);
+  background:
+    radial-gradient(
+      circle at 90% 20%,
+      rgba(212, 175, 55, 0.2) 0%,
+      transparent 55%
+    ),
+    linear-gradient(135deg, var(--choco-deep) 0%, var(--choco-rich) 100%);
+  border: 1px solid rgba(212, 175, 55, 0.38);
+  box-shadow: var(--shadow-card-hover);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .menu-custom-banner {
+    flex-direction: row;
+    align-items: center;
+    padding: 2.75rem 3rem;
+  }
+}
+
+.menu-custom-banner-text .section-eyebrow {
+  color: var(--gold-bright);
+}
+
+.menu-custom-banner-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.8vw, 2.05rem);
+  font-weight: 700;
+  color: var(--surface-ivory);
+  margin: 0 0 0.5rem;
+  line-height: 1.2;
+}
+
+.menu-custom-banner-desc {
+  margin: 0;
+  color: rgba(251, 247, 240, 0.82);
+  max-width: 54ch;
+  font-size: 0.96rem;
+}
+
+.menu-custom-banner-cta {
+  flex-shrink: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .menu-card-image,
+  .menu-card-order-btn,
+  .menu-tab {
+    transition: none;
+  }
+}

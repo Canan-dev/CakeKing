@@ -1,0 +1,210 @@
+:root {
+  /* Core Palette: Warm Cream, Rich Chocolate, Royal Gold */
+  --bg-cream: #fbf7f0;
+  --bg-cream-alt: #f4ecdf;
+  --surface-ivory: #fffdf9;
+  --choco-deep: #24130b;
+  --choco-rich: #3b2314;
+  --choco-medium: #5c3a28;
+  --choco-muted: #7a5846;
+
+  --gold-royal: #d4af37;
+  --gold-bright: #e9c966;
+  --gold-deep: #b68d1e;
+  --gold-soft: rgba(212, 175, 55, 0.16);
+
+  --whatsapp-green: #25d366;
+  --whatsapp-dark: #128c7e;
+
+  /* Typography */
+  --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Radii & Shadows */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 9999px;
+
+  --shadow-soft: 0 10px 30px -10px rgba(36, 19, 11, 0.1);
+  --shadow-card-hover: 0 22px 44px -14px rgba(36, 19, 11, 0.2);
+  --shadow-gold-glow: 0 8px 28px rgba(212, 175, 55, 0.42);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-cream);
+  color: var(--choco-rich);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+@media (max-width: 768px) {
+  body {
+    padding-bottom: 90px;
+  }
+}
+
+::selection {
+  background-color: var(--gold-royal);
+  color: var(--choco-deep);
+}
+
+img,
+video {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding-inline: 2rem;
+  }
+}
+
+.section-padding {
+  padding-block: 4.5rem;
+}
+
+@media (min-width: 768px) {
+  .section-padding {
+    padding-block: 6rem;
+  }
+}
+
+.section-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold-deep);
+  margin-bottom: 0.75rem;
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.95rem, 4vw, 3rem);
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--choco-deep);
+  margin: 0 0 0.85rem;
+}
+
+.section-subtitle {
+  font-size: clamp(0.98rem, 1.5vw, 1.1rem);
+  color: var(--choco-muted);
+  max-width: 58ch;
+  margin: 0;
+}
+
+/* Gold Glowing CTA */
+.btn-royal-gold {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 0.95rem 1.85rem;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(135deg, var(--gold-bright) 0%, var(--gold-royal) 55%, var(--gold-deep) 100%);
+  color: var(--choco-deep);
+  font-weight: 700;
+  font-size: 1rem;
+  letter-spacing: 0.01em;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  box-shadow: var(--shadow-gold-glow);
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease, filter 0.25s ease;
+  overflow: hidden;
+}
+
+.btn-royal-gold::after {
+  content: '';
+  position: absolute;
+  inset: -4px;
+  border-radius: inherit;
+  background: radial-gradient(circle, rgba(233, 201, 102, 0.45) 0%, transparent 70%);
+  opacity: 0.65;
+  z-index: -1;
+  animation: goldPulse 2.8s ease-in-out infinite;
+}
+
+.btn-royal-gold:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 12px 34px rgba(212, 175, 55, 0.6);
+  filter: brightness(1.04);
+}
+
+.btn-royal-gold:active {
+  transform: translateY(0) scale(0.99);
+}
+
+@keyframes goldPulse {
+  0%,
+  100% {
+    opacity: 0.45;
+    transform: scale(0.98);
+  }
+  50% {
+    opacity: 0.9;
+    transform: scale(1.04);
+  }
+}
+
+/* Sticky Glassmorphism Header */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  background: rgba(251, 247, 240, 0.78);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.22);
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.site-header--scrolled {
+  background: rgba(251, 247, 240, 0.92);
+  box-shadow: 0 8px 28px -12px rgba(36, 19, 11, 0.14);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .btn-royal-gold::after {
+    animation: none;
+  }
+}

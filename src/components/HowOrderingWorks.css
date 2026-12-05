@@ -1,0 +1,115 @@
+.timeline-section {
+  background: linear-gradient(180deg, var(--bg-cream-alt) 0%, var(--bg-cream) 100%);
+  border-top: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.timeline-header {
+  text-align: center;
+  max-width: 640px;
+  margin-inline: auto;
+  margin-bottom: 3.25rem;
+}
+
+.timeline-header .section-subtitle {
+  margin-inline: auto;
+}
+
+.timeline-track-wrap {
+  position: relative;
+}
+
+.timeline-connector {
+  display: none;
+}
+
+@media (min-width: 900px) {
+  .timeline-connector {
+    display: block;
+    position: absolute;
+    top: 2.8rem;
+    left: 10%;
+    right: 10%;
+    height: 2px;
+    background: linear-gradient(
+      90deg,
+      rgba(212, 175, 55, 0.25),
+      var(--gold-royal),
+      rgba(212, 175, 55, 0.25)
+    );
+    transform-origin: left center;
+    z-index: 0;
+  }
+}
+
+.timeline-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 900px) {
+  .timeline-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+  }
+}
+
+.timeline-card {
+  background-color: var(--surface-ivory);
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(212, 175, 55, 0.28);
+  padding: 1.75rem 1.5rem;
+  box-shadow: var(--shadow-soft);
+  transition: transform 0.28s ease, box-shadow 0.28s ease;
+}
+
+.timeline-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-card-hover);
+}
+
+.timeline-step-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.25rem;
+}
+
+.timeline-icon-wrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3.35rem;
+  height: 3.35rem;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--gold-bright) 0%, var(--gold-royal) 100%);
+  color: var(--choco-deep);
+  box-shadow: 0 8px 20px rgba(212, 175, 55, 0.35);
+}
+
+.timeline-step-num {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold-deep);
+  background: var(--gold-soft);
+  padding: 0.3rem 0.75rem;
+  border-radius: var(--radius-pill);
+}
+
+.timeline-step-title {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--choco-deep);
+  margin: 0 0 0.55rem;
+}
+
+.timeline-step-desc {
+  font-size: 0.94rem;
+  color: var(--choco-muted);
+  margin: 0;
+}

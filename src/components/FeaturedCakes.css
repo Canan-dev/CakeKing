@@ -1,0 +1,163 @@
+.cakes-section {
+  background-color: var(--bg-cream);
+}
+
+.cakes-header {
+  text-align: center;
+  max-width: 680px;
+  margin-inline: auto;
+  margin-bottom: 3rem;
+}
+
+.cakes-header .section-subtitle {
+  margin-inline: auto;
+}
+
+.cakes-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.75rem;
+}
+
+@media (min-width: 640px) {
+  .cakes-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .cakes-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+  }
+}
+
+.cake-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--surface-ivory);
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(212, 175, 55, 0.24);
+  box-shadow: var(--shadow-soft);
+  overflow: hidden;
+  transition: box-shadow 0.32s ease, border-color 0.32s ease;
+  will-change: transform;
+}
+
+.cake-card:hover {
+  box-shadow: var(--shadow-card-hover);
+  border-color: rgba(212, 175, 55, 0.58);
+}
+
+.cake-media-wrap {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  background-color: var(--bg-cream-alt);
+}
+
+.cake-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.cake-card:hover .cake-image {
+  transform: scale(1.07);
+}
+
+.cake-badge {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  padding: 0.32rem 0.8rem;
+  border-radius: var(--radius-pill);
+  background: rgba(36, 19, 11, 0.86);
+  border: 1px solid rgba(233, 201, 102, 0.65);
+  color: var(--gold-bright);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  backdrop-filter: blur(8px);
+}
+
+.cake-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 1.4rem 1.45rem 1.55rem;
+}
+
+.cake-meta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.55rem;
+}
+
+.cake-price {
+  font-weight: 700;
+  font-size: 1.02rem;
+  color: var(--gold-deep);
+  background: var(--gold-soft);
+  padding: 0.25rem 0.7rem;
+  border-radius: var(--radius-pill);
+}
+
+.cake-servings {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.32rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--choco-muted);
+}
+
+.cake-name {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--choco-deep);
+  margin: 0 0 0.25rem;
+  line-height: 1.25;
+}
+
+.cake-flavor {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--choco-medium);
+  margin: 0 0 0.7rem;
+}
+
+.cake-desc {
+  font-size: 0.9rem;
+  color: var(--choco-muted);
+  margin: 0 0 1.35rem;
+  flex: 1;
+}
+
+.cake-order-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 100%;
+  padding: 0.85rem 1.25rem;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(135deg, var(--choco-rich) 0%, var(--choco-deep) 100%);
+  color: var(--gold-bright);
+  font-weight: 700;
+  font-size: 0.94rem;
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  transition: transform 0.22s ease, box-shadow 0.22s ease, background 0.22s ease;
+}
+
+.cake-order-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px -8px rgba(36, 19, 11, 0.45);
+  background: linear-gradient(135deg, var(--gold-royal) 0%, var(--gold-deep) 100%);
+  color: var(--choco-deep);
+}

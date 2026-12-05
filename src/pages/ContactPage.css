@@ -1,0 +1,434 @@
+.contact-page {
+  background-color: var(--bg-cream);
+}
+
+/* Hero & Direct Contact Channels */
+.contact-hero {
+  background: radial-gradient(
+      circle at top right,
+      rgba(212, 175, 55, 0.14),
+      transparent 48%
+    ),
+    linear-gradient(180deg, var(--bg-cream-alt) 0%, var(--bg-cream) 100%);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.18);
+}
+
+.contact-hero-header {
+  text-align: center;
+  max-width: 680px;
+  margin-inline: auto;
+  margin-bottom: 2.75rem;
+}
+
+.contact-hero-subtitle {
+  margin-inline: auto;
+}
+
+.contact-channels-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  max-width: 860px;
+  margin-inline: auto;
+  margin-bottom: 2.25rem;
+}
+
+@media (min-width: 700px) {
+  .contact-channels-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+}
+
+.contact-channel-card {
+  display: flex;
+  align-items: center;
+  gap: 1.15rem;
+  padding: 1.4rem 1.5rem;
+  background-color: var(--surface-ivory);
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(212, 175, 55, 0.28);
+  box-shadow: var(--shadow-soft);
+  transition: box-shadow 0.3s ease, border-color 0.3s ease;
+  will-change: transform;
+}
+
+.contact-channel-card:hover {
+  box-shadow: var(--shadow-card-hover);
+  border-color: rgba(212, 175, 55, 0.65);
+}
+
+.contact-channel-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 54px;
+  height: 54px;
+  border-radius: var(--radius-md);
+}
+
+.contact-channel-icon--whatsapp {
+  background: rgba(37, 211, 102, 0.14);
+  color: var(--whatsapp-dark);
+  border: 1px solid rgba(37, 211, 102, 0.32);
+}
+
+.contact-channel-icon--phone {
+  background: var(--gold-soft);
+  color: var(--choco-deep);
+  border: 1px solid rgba(212, 175, 55, 0.42);
+}
+
+.contact-channel-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  min-width: 0;
+}
+
+.contact-channel-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold-deep);
+}
+
+.contact-channel-value {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--choco-deep);
+  line-height: 1.25;
+}
+
+.contact-channel-hint {
+  font-size: 0.84rem;
+  color: var(--choco-muted);
+  word-break: break-word;
+}
+
+.contact-hero-cta-wrap {
+  display: flex;
+  justify-content: center;
+}
+
+/* Kampala Delivery Zones */
+.delivery-zones-section {
+  background-color: var(--bg-cream);
+}
+
+.zones-header {
+  text-align: center;
+  max-width: 680px;
+  margin-inline: auto;
+  margin-bottom: 3rem;
+}
+
+.zones-header .section-subtitle {
+  margin-inline: auto;
+}
+
+.zones-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.4rem;
+}
+
+@media (min-width: 640px) {
+  .zones-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .zones-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.65rem;
+  }
+}
+
+.zone-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1.55rem 1.5rem;
+  background-color: var(--surface-ivory);
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(212, 175, 55, 0.25);
+  box-shadow: var(--shadow-soft);
+  transition: box-shadow 0.3s ease, border-color 0.3s ease;
+  will-change: transform;
+}
+
+.zone-card:hover {
+  box-shadow: var(--shadow-card-hover);
+  border-color: rgba(212, 175, 55, 0.62);
+}
+
+.zone-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.9rem;
+}
+
+.zone-tier-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.28rem 0.72rem;
+  border-radius: var(--radius-pill);
+  background: var(--gold-soft);
+  border: 1px solid rgba(212, 175, 55, 0.36);
+  color: var(--choco-deep);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.zone-fee {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--gold-deep);
+  white-space: nowrap;
+}
+
+.zone-name {
+  font-family: var(--font-display);
+  font-size: 1.28rem;
+  font-weight: 700;
+  color: var(--choco-deep);
+  margin: 0 0 0.5rem;
+  line-height: 1.3;
+}
+
+.zone-coverage {
+  font-size: 0.92rem;
+  color: var(--choco-muted);
+  margin: 0 0 1.35rem;
+  flex: 1;
+}
+
+.zone-meta-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-top: 0.95rem;
+  border-top: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.zone-eta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--choco-rich);
+}
+
+.zone-book-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--gold-deep);
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.zone-book-link:hover {
+  color: var(--choco-deep);
+  transform: translateX(2px);
+}
+
+/* Pickup Hours & Studio Info */
+.studio-pickup-section {
+  background: linear-gradient(180deg, var(--bg-cream) 0%, var(--bg-cream-alt) 100%);
+  border-top: 1px solid rgba(212, 175, 55, 0.16);
+}
+
+.studio-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.75rem;
+}
+
+@media (min-width: 860px) {
+  .studio-grid {
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 2rem;
+  }
+}
+
+.studio-card {
+  display: flex;
+  flex-direction: column;
+  padding: 2rem 1.75rem;
+  background-color: var(--surface-ivory);
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(212, 175, 55, 0.28);
+  box-shadow: var(--shadow-soft);
+  transition: box-shadow 0.3s ease, border-color 0.3s ease;
+  will-change: transform;
+}
+
+.studio-card:hover {
+  box-shadow: var(--shadow-card-hover);
+  border-color: rgba(212, 175, 55, 0.58);
+}
+
+.studio-card--highlight {
+  background: linear-gradient(
+    145deg,
+    var(--surface-ivory) 0%,
+    rgba(244, 236, 223, 0.72) 100%
+  );
+}
+
+.studio-card-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.4rem;
+}
+
+.studio-icon-wrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  border-radius: var(--radius-md);
+  background: var(--gold-soft);
+  border: 1px solid rgba(212, 175, 55, 0.42);
+  color: var(--choco-deep);
+  flex-shrink: 0;
+}
+
+.studio-eyebrow {
+  margin-bottom: 0.2rem;
+}
+
+.studio-card-title {
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: var(--choco-deep);
+  margin: 0;
+  line-height: 1.2;
+}
+
+.pickup-hours-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.pickup-hours-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.9rem 1.1rem;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-cream);
+  border: 1px solid rgba(212, 175, 55, 0.22);
+}
+
+.pickup-days {
+  font-weight: 700;
+  color: var(--choco-deep);
+  font-size: 0.96rem;
+}
+
+.pickup-time {
+  font-weight: 700;
+  color: var(--gold-deep);
+  font-size: 0.95rem;
+}
+
+.studio-card-note {
+  margin: auto 0 0;
+  font-size: 0.9rem;
+  color: var(--choco-muted);
+}
+
+.studio-card-desc {
+  font-size: 0.98rem;
+  color: var(--choco-rich);
+  margin: 0 0 1.2rem;
+}
+
+.studio-perks-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.65rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.studio-perks-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  font-size: 0.92rem;
+  color: var(--choco-muted);
+}
+
+.studio-perks-list svg {
+  flex-shrink: 0;
+  margin-top: 0.2rem;
+  color: var(--gold-deep);
+}
+
+.studio-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  margin-top: auto;
+}
+
+.studio-action-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.78rem 1.25rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.9rem;
+  font-weight: 700;
+  transition: transform 0.22s ease, box-shadow 0.22s ease, filter 0.22s ease;
+}
+
+.studio-action-btn:hover {
+  transform: translateY(-2px);
+}
+
+.studio-action-btn--whatsapp {
+  background-color: var(--whatsapp-green);
+  color: #ffffff;
+  box-shadow: 0 8px 20px rgba(37, 211, 102, 0.28);
+}
+
+.studio-action-btn--whatsapp:hover {
+  background-color: var(--whatsapp-dark);
+}
+
+.studio-action-btn--call {
+  background-color: var(--choco-deep);
+  color: var(--gold-bright);
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  box-shadow: var(--shadow-soft);
+}
+
+.studio-action-btn--call:hover {
+  filter: brightness(1.1);
+}
