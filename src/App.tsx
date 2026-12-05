@@ -2,6 +2,7 @@ import { Layout } from './components/Layout';
 import { Hero } from './components/Hero';
 import { FeaturedCakes } from './components/FeaturedCakes';
 import { HowOrderingWorks } from './components/HowOrderingWorks';
+import { SplashScreen } from './components/SplashScreen';
 import { MenuPage } from './pages/MenuPage';
 import { CustomOrderPage } from './pages/CustomOrderPage';
 import { ContactPage } from './pages/ContactPage';
@@ -12,6 +13,7 @@ export function App() {
 
   return (
     <Layout>
+      <SplashScreen />
       {route === '/' && (
         <>
           <Hero />
