@@ -21,7 +21,7 @@ export function Footer() {
           <div className="footer-logo">
             <span className="footer-logo-wrap">
               <img
-                src="/images/cakeking-logo.png"
+                src="/images/cakeking-logo.jpg"
                 alt="CakeKing Logo"
                 className="footer-logo-img"
               />

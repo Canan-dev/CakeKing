@@ -50,7 +50,7 @@ export function Header() {
         >
           <span className="brand-logo-wrap">
             <img
-              src="/images/cakeking-logo.png"
+              src="/images/cakeking-logo.jpg"
               alt="CakeKing Logo"
               className="brand-logo-img"
             />
