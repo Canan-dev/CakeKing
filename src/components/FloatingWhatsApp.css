@@ -1,7 +1,7 @@
 .floating-wa {
   position: fixed;
   right: 16px;
-  bottom: 80px;
+  bottom: 92px;
   z-index: 60;
   display: inline-flex;
   align-items: center;

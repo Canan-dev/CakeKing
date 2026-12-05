@@ -1,4 +1,5 @@
 import type { MouseEvent } from 'react';
+import { motion } from 'framer-motion';
 import { CakeSlice, Home, Phone, Sparkles } from 'lucide-react';
 import {
   navigateTo,
@@ -33,18 +34,33 @@ export function MobileBottomNav() {
         const isActive = currentRoute === item.route;
 
         return (
-          <a
+          <motion.a
             key={item.route}
             href={item.route}
             onClick={(e) => handleClick(e, item.route)}
             className={`mobile-bottom-link ${isActive ? 'mobile-bottom-link--active' : ''}`}
             aria-current={isActive ? 'page' : undefined}
+            whileTap={{ scale: 0.94 }}
+            transition={{ type: 'spring', stiffness: 500, damping: 30 }}
           >
-            <span className="mobile-bottom-icon-wrap">
-              <Icon size={20} strokeWidth={isActive ? 2.3 : 1.9} />
+            {isActive && (
+              <motion.span
+                layoutId="activeNavGlass"
+                className="mobile-bottom-active-glass"
+                aria-hidden="true"
+                transition={{
+                  type: 'spring',
+                  stiffness: 420,
+                  damping: 32,
+                  mass: 0.85,
+                }}
+              />
+            )}
+            <span className="mobile-bottom-content">
+              <Icon size={19} strokeWidth={isActive ? 2.35 : 1.9} />
+              <span className="mobile-bottom-label">{item.label}</span>
             </span>
-            <span className="mobile-bottom-label">{item.label}</span>
-          </a>
+          </motion.a>
         );
       })}
     </nav>
